@@ -1,0 +1,17 @@
+{
+  "name": "Depot.AI",
+  "short_name": "Depot.AI",
+  "description": "KI-gestützte Portfolio-Analyse für 3 Depots",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d08",
+  "theme_color": "#080d08",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23080d08'/><text y='.9em' font-size='90' x='5'>◈</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
